@@ -33,6 +33,7 @@ B.Tech in Computer Science Engineering, specialization in Cloud Technology and I
 | AWS Cloud Practitioner Essentials | Amazon Web Services |
 | Web Development Fundamentals | IBM |
 | Risk Management and Fraud Detection Using Generative AI | IBM |
+| Enterprise Design Thinking Practitioner | IBM |
 
 ## Focus areas
 
